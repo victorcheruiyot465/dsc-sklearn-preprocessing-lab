@@ -816,3 +816,8 @@ Great, that worked! Now we have completed the full process of preprocessing the 
 ## Summary
 
 In this cumulative lab, you used various techniques to prepare the Ames Housing data for modeling. You filtered down the full dataset to only relevant columns, filled in missing values, and converted categorical data into numeric data. Each time, you practiced the scikit-learn transformer workflow by instantiating the transformer, fitting on the relevant training data, transforming the training data, and transforming the test data at the end (without re-instantiating or re-fitting the transformer object).
+
+
+## Interactive data preview
+
+From the repository root, run `pip install -r requirements-ui.txt` and `streamlit run dashboard.py`. The companion view summarizes the Ames dataset; the notebook remains the guided preprocessing lab.
